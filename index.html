@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Durgachi's Love Quest</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stars"></div><div class="falling-hearts"></div>
+
+
+<div id="intro-screen" class="window">
+  <h1>🎮 LOVE QUEST 🎮</h1>
+  <p>Happy 3 Years, Durgachi ❤️</p>
+  <p>Start kodukku...</p>
+  <button onclick="startGame()"> START</button>
+</div>
+
+<div id="password-screen" class="window hidden" class="window">
+  <h1>💖 LOVE QUEST 💖</h1>
+  <p>Password adikku Durgachi...</p>
+  <input id="password" type="password" placeholder="Password">
+  <button onclick="checkPassword()">START</button>
+  <p id="msg"></p>
+</div>
+
+<div id="quiz-screen" class="window hidden">
+  <h2 id="progress"></h2>
+  <div id="meter">♡♡♡♡♡</div>
+  <h3 id="question"></h3>
+  <div id="options"></div>
+</div>
+
+
+
+<div id="cake-screen" class="window hidden">
+  <h1>🎂 Happy 3 Years! 🎂</h1>
+  <div id="cake">🎂</div>
+  <button id="cutBtn" onclick="cutCake()">Cut the Cake 🎂</button>
+  <div id="cakeMessage" class="hidden">
+    <h2>💖 I love you, Janummeeee 💖</h2>
+    <p>Ee cake il ente sneham motham ondee.. ❤️</p>
+    <button onclick="showFinalMessage()">Next ❤️</button>
+  </div>
+</div>
+
+
+<div id="letter-screen" class="window hidden">
+  <h1>📩 A Letter Has Appeared!</h1>
+  <p>Ente mugham manassil vechond thurakku... ❤️</p>
+  <div class="letter-icon">💌</div>
+  <button onclick="openLetter()">Open Letter 💌</button>
+</div>
+
+<div id="final-screen" class="window hidden">
+  <h1>🏆 QUEST COMPLETE!</h1>
+  <div class="kiss-hearts">
+    <div class="h">💖</div>
+    <div class="h">💗</div>
+  </div>
+  <div class="message-box">
+  <p id="love-message">
+  💖 To My Durgachi 💖<br><br>
+  Happy 3rd Anniversary, Janummeeeee. ❤️<br><br>
+  Three years ago, I never imagined that one person could become such an important part of my life. But here you are—my happiness, my comfort, and one of the best things that has ever happened to me.<br><br>
+  Thank you for every smile, every laugh, and every beautiful memory we've created together. Even the smallest moments with you have become memories that I treasure.<br><br>
+  These three years have taught me what love truly feels like, and if I had the chance to start all over again, I would still choose you every single time. Pinne ee adi idunnath okke ishtam kond aan ketto. ❤️<br><br>
+  No matter where life takes us, a part of my heart will always belong to you. And finally, Thank you janumme for making me the man i am today.Neritt kand onnum tharan patoola so ith kondu mwolu thripthipedanam.<br><br>
+  I love you soooo muchhhh. ❤️<br><br>
+  I hope this made u happy. ❤️<br><br>
+  Forever and always,<br><br>
+  Your MI/Myna/Anney/Annachi💖
+  </p>
+  </div>
+  <button id="wishBtn" onclick="openWishScreen()">🌠 Mi made a wish(Click cheyy)</button>
+</div>
+
+
+<div id="wish-screen" class="window hidden">
+  <h1>🌠 A Special Wish 🌠</h1>
+  <p id="wishLoading">Mi has wished for something... ✨</p>
+
+  <div id="wishResult" class="hidden">
+    <p>❤️ My wish is simple:</p>
+    <p>More laughs, more memories,more ummas and many more anniversaries with you, Januammeeee. ❤️</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
